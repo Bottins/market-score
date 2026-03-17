@@ -885,6 +885,3 @@ pytest -q
 - **Outputs**: `backend/data/outputs/YYYY-MM-DD/*.json`
 - **Batch Registry**: `backend/data/processed/openai_batches_registry.json`
 
----
-
-**Built with precision. Powered by AI. Designed for production.**
